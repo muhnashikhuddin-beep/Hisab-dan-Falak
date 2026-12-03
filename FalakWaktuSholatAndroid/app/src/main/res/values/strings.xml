@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Falak &amp; Waktu Sholat</string>
+    <string name="widget_name">Widget Falak &amp; Sholat</string>
+    <string name="widget_desc">Menampilkan jam WIB/WIS, hari &amp; tanggal, sisa waktu sholat berikutnya, dan agenda hari ini.</string>
+</resources>
